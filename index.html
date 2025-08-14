@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loco por el Motor - Concesionario de Autos GT Deportivos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <i class="fas fa-car-side"></i>
+                <h1>Loco por el Motor</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Loco por el Motor</h1>
+            <h2>Tu Destino para Autos GT Deportivos</h2>
+            <p>Descubre nuestra colección exclusiva de vehículos de alto rendimiento listos para tunear</p>
+            <a href="#catalogo" class="btn-primary">Ver Catálogo</a>
+        </div>
+        <div class="hero-image">
+            <div class="car-showcase">
+                <i class="fas fa-car-side"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="nosotros" class="about">
+        <div class="container">
+            <h2>Sobre Nosotros</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Pasión por la Velocidad</h3>
+                    <p>En "Loco por el Motor" somos apasionados por los autos deportivos de alto rendimiento. Nos especializamos en vehículos GT que no solo ofrecen potencia excepcional, sino que también están diseñados para ser personalizados y tuneados según tus preferencias.</p>
+                    <p>Nuestro equipo de expertos te ayudará a encontrar el auto perfecto y te asesorará en todas las modificaciones que desees realizar.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-tools"></i>
+                            <h4>Servicio Técnico</h4>
+                            <p>Equipo especializado en tuning</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Garantía</h4>
+                            <p>Vehículos certificados y garantizados</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <h4>Asesoría</h4>
+                            <p>Experiencia personalizada</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalogo" class="catalog">
+        <div class="container">
+            <h2>Nuestro Catálogo</h2>
+            <p class="catalog-subtitle">Descubre nuestra selección de autos GT deportivos</p>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="toyota">Toyota</button>
+                <button class="filter-btn" data-filter="nissan">Nissan</button>
+                <button class="filter-btn" data-filter="mazda">Mazda</button>
+                <button class="filter-btn" data-filter="subaru">Subaru</button>
+                <button class="filter-btn" data-filter="mitsubishi">Mitsubishi</button>
+                <button class="filter-btn" data-filter="honda">Honda</button>
+            </div>
+
+            <div class="vehicles-grid" id="vehiclesGrid">
+                <!-- Los vehículos se cargarán dinámicamente con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2>Contáctanos</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Av. Deportiva 123, Zona Industrial</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@locoporelmotor.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horarios</h4>
+                            <p>Lun - Vie: 9:00 AM - 7:00 PM<br>Sáb: 9:00 AM - 5:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <h3>Envíanos un Mensaje</h3>
+                    <div class="form-group">
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Tu email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="telefono" name="telefono" placeholder="Tu teléfono">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="mensaje" name="mensaje" placeholder="Tu mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección del iframe -->
+    <section id="iframe-section" class="iframe-section">
+        <div class="container">
+            <h2>Información Adicional</h2>
+            <div class="iframe-container">
+                <iframe
+                    src="https://www.chatbase.co/chatbot-iframe/37d-sUbXw1_pgaV9eOybT"
+                    width="100%"
+                    style="height: 100%; min-height: 700px"
+                    frameborder="0"
+                ></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Loco por el Motor</h3>
+                    <p>Tu destino para autos GT deportivos de alto rendimiento.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#catalogo">Catálogo</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li>Venta de Vehículos</li>
+                        <li>Tuning y Modificaciones</li>
+                        <li>Mantenimiento</li>
+                        <li>Asesoría Técnica</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Loco por el Motor. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

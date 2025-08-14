@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Vehículo - Loco por el Motor</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <i class="fas fa-car-side"></i>
+                    <h1>Loco por el Motor</h1>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#catalogo">Catálogo</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Vehicle Detail Section -->
+    <section class="vehicle-detail">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Inicio</a> / 
+                <a href="index.html#catalogo">Catálogo</a> / 
+                <span id="vehicleName">Vehículo</span>
+            </div>
+
+            <div class="vehicle-content">
+                <!-- Vehicle Images -->
+                <div class="vehicle-images">
+                    <div class="main-image">
+                        <img id="mainImage" src="" alt="Vehículo principal">
+                    </div>
+                    <div class="image-gallery" id="imageGallery">
+                        <!-- Las imágenes se cargarán dinámicamente -->
+                    </div>
+                </div>
+
+                <!-- Vehicle Info -->
+                <div class="vehicle-info">
+                    <h1 id="vehicleTitle">Nombre del Vehículo</h1>
+                    <div class="vehicle-price">
+                        <span class="price" id="vehiclePrice">$0</span>
+                        <span class="currency">USD</span>
+                    </div>
+                    
+                    <div class="vehicle-specs">
+                        <div class="spec-item">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Marca: <strong id="vehicleBrand">-</strong></span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Año: <strong id="vehicleYear">-</strong></span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-cog"></i>
+                            <span>Transmisión: <strong id="vehicleTransmission">-</strong></span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-gas-pump"></i>
+                            <span>Combustible: <strong id="vehicleFuel">-</strong></span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-road"></i>
+                            <span>Kilometraje: <strong id="vehicleMileage">-</strong></span>
+                        </div>
+                        <div class="spec-item">
+                            <i class="fas fa-palette"></i>
+                            <span>Color: <strong id="vehicleColor">-</strong></span>
+                        </div>
+                    </div>
+
+                    <div class="vehicle-description">
+                        <h3>Descripción</h3>
+                        <p id="vehicleDescription">Descripción del vehículo...</p>
+                    </div>
+
+                    <div class="vehicle-features">
+                        <h3>Características Destacadas</h3>
+                        <ul id="vehicleFeatures">
+                            <!-- Las características se cargarán dinámicamente -->
+                        </ul>
+                    </div>
+
+                    <!-- Purchase Section -->
+                    <div class="purchase-section">
+                        <h3>¿Te interesa este vehículo?</h3>
+                        <div class="purchase-options">
+                            <button class="btn-primary btn-large" id="buyNowBtn">
+                                <i class="fas fa-shopping-cart"></i>
+                                Comprar Ahora
+                            </button>
+                            <button class="btn-secondary btn-large" id="contactBtn">
+                                <i class="fas fa-phone"></i>
+                                Contactar Vendedor
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vehicle Details Tabs -->
+            <div class="vehicle-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="specs">Especificaciones Técnicas</button>
+                    <button class="tab-btn" data-tab="performance">Rendimiento</button>
+                    <button class="tab-btn" data-tab="modifications">Modificaciones Disponibles</button>
+                    <button class="tab-btn" data-tab="warranty">Garantía</button>
+                </div>
+
+                <div class="tab-content">
+                    <!-- Technical Specifications -->
+                    <div class="tab-pane active" id="specs">
+                        <div class="specs-grid" id="technicalSpecs">
+                            <!-- Las especificaciones se cargarán dinámicamente -->
+                        </div>
+                    </div>
+
+                    <!-- Performance -->
+                    <div class="tab-pane" id="performance">
+                        <div class="performance-info">
+                            <h3>Datos de Rendimiento</h3>
+                            <div class="performance-stats">
+                                <div class="stat-item">
+                                    <div class="stat-value" id="maxSpeed">0</div>
+                                    <div class="stat-label">Velocidad Máxima (km/h)</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value" id="acceleration">0</div>
+                                    <div class="stat-label">0-100 km/h (seg)</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value" id="power">0</div>
+                                    <div class="stat-label">Potencia (HP)</div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-value" id="torque">0</div>
+                                    <div class="stat-label">Torque (Nm)</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Modifications -->
+                    <div class="tab-pane" id="modifications">
+                        <div class="modifications-info">
+                            <h3>Modificaciones Disponibles</h3>
+                            <div class="mods-grid" id="modificationsGrid">
+                                <!-- Las modificaciones se cargarán dinámicamente -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Warranty -->
+                    <div class="tab-pane" id="warranty">
+                        <div class="warranty-info">
+                            <h3>Información de Garantía</h3>
+                            <div class="warranty-details">
+                                <div class="warranty-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <div>
+                                        <h4>Garantía del Motor</h4>
+                                        <p>12 meses o 20,000 km</p>
+                                    </div>
+                                </div>
+                                <div class="warranty-item">
+                                    <i class="fas fa-tools"></i>
+                                    <div>
+                                        <h4>Garantía de Modificaciones</h4>
+                                        <p>6 meses en todas las modificaciones realizadas</p>
+                                    </div>
+                                </div>
+                                <div class="warranty-item">
+                                    <i class="fas fa-car"></i>
+                                    <div>
+                                        <h4>Garantía General</h4>
+                                        <p>6 meses en componentes principales</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Vehicles -->
+            <div class="related-vehicles">
+                <h3>Vehículos Relacionados</h3>
+                <div class="related-grid" id="relatedVehicles">
+                    <!-- Los vehículos relacionados se cargarán dinámicamente -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección del iframe -->
+    <section id="iframe-section" class="iframe-section">
+        <div class="container">
+            <h2>Información Adicional</h2>
+            <div class="iframe-container">
+                <iframe
+                    src="https://www.chatbase.co/chatbase.co/chatbot-iframe/37d-sUbXw1_pgaV9eOybT"
+                    width="100%"
+                    style="height: 100%; min-height: 700px"
+                    frameborder="0"
+                ></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Purchase Modal -->
+    <div class="modal" id="purchaseModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Comprar Vehículo</h2>
+            <form id="purchaseForm">
+                <div class="form-group">
+                    <label for="buyerName">Nombre Completo *</label>
+                    <input type="text" id="buyerName" name="buyerName" required>
+                </div>
+                <div class="form-group">
+                    <label for="buyerEmail">Email *</label>
+                    <input type="email" id="buyerEmail" name="buyerEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="buyerPhone">Teléfono *</label>
+                    <input type="tel" id="buyerPhone" name="buyerPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="buyerAddress">Dirección</label>
+                    <textarea id="buyerAddress" name="buyerAddress" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="paymentMethod">Método de Pago *</label>
+                    <select id="paymentMethod" name="paymentMethod" required>
+                        <option value="">Selecciona método de pago</option>
+                        <option value="efectivo">Efectivo</option>
+                        <option value="transferencia">Transferencia Bancaria</option>
+                        <option value="financiamiento">Financiamiento</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="deliveryDate">Fecha de Entrega Deseada</label>
+                    <input type="date" id="deliveryDate" name="deliveryDate">
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" id="cancelPurchase">Cancelar</button>
+                    <button type="submit" class="btn-primary">Confirmar Compra</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div class="modal" id="contactModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Contactar Vendedor</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="contactName">Nombre Completo *</label>
+                    <input type="text" id="contactName" name="contactName" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactEmail">Email *</label>
+                    <input type="email" id="contactEmail" name="contactEmail" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactPhone">Teléfono *</label>
+                    <input type="tel" id="contactPhone" name="contactPhone" required>
+                </div>
+                <div class="form-group">
+                    <label for="contactMessage">Mensaje *</label>
+                    <textarea id="contactMessage" name="contactMessage" rows="5" placeholder="Cuéntanos sobre tu interés en este vehículo..." required></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-secondary" id="cancelContact">Cancelar</button>
+                    <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Loco por el Motor</h3>
+                    <p>Tu destino para autos GT deportivos de alto rendimiento.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html#inicio">Inicio</a></li>
+                        <li><a href="index.html#nosotros">Nosotros</a></li>
+                        <li><a href="index.html#catalogo">Catálogo</a></li>
+                        <li><a href="index.html#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li>Venta de Vehículos</li>
+                        <li>Tuning y Modificaciones</li>
+                        <li>Mantenimiento</li>
+                        <li>Asesoría Técnica</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Loco por el Motor. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="vehicle-detail.js"></script>
+</body>
+</html>
